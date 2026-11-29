@@ -65,7 +65,9 @@ jq '[.layers[].size] | add' /tmp/img/manifest.json                       # size
 for l in $(jq -r '.layers[].digest' /tmp/img/manifest.json); do zstd -dc "/tmp/img/${l#sha256:}"; done | wc -c   # installedSize
 ```
 
-`minMemoryMB` is its settled anonymous memory after startup (the cgroup's `anon`). Anything the app
+`minMemoryMB` is its settled anonymous memory after startup (the cgroup's `anon`). Four times it is
+the container's memory limit, so an app whose work swings further than that declares what its
+swings need (Audiobookshelf: 128, for a shelf of covers resized at once). Anything the app
 needs beyond what a manifest can express is product code in briard, keyed on the app's name.
 
 ## Checks
