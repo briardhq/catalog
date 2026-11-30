@@ -65,10 +65,22 @@ jq '[.layers[].size] | add' /tmp/img/manifest.json                       # size
 for l in $(jq -r '.layers[].digest' /tmp/img/manifest.json); do zstd -dc "/tmp/img/${l#sha256:}"; done | wc -c   # installedSize
 ```
 
-`minMemoryMB` is its settled anonymous memory after startup (the cgroup's `anon`). Four times it is
-the container's memory limit, so an app whose work swings further than that declares what its
-swings need (Audiobookshelf: 128, for a shelf of covers resized at once). Anything the app
-needs beyond what a manifest can express is product code in briard, keyed on the app's name.
+An entry declares its app's memory in two figures, both in MB and both measured on a node with
+the app holding data, as the sum of its container's anonymous memory and what it has in swap
+(the cgroup's `anon` and `memory.swap.current`), sampled once a minute:
+
+- `minMemoryMB` is what the app typically holds: the median over an hour of ordinary use. The
+  name is older than the meaning; it is not the least the app runs in. A node grows its VM to
+  hold it before the app starts, and before installing the app.
+- `peakMemoryMB`, optional, is the most the app held during its heaviest ordinary work (a
+  library scan, a full sync, a shelf of covers resized at once). An entry that leaves it out has
+  four times `minMemoryMB`. Twice the peak is the container's memory limit, and an app that
+  stays over its peak for half an hour is reported to the household. An entry that declares one
+  needs `minBriard` at the first release that reads the field, since an older node refuses a
+  field it does not know.
+
+A changed figure is a new entry, as any change to an entry's bytes is. Anything the app needs
+beyond what a manifest can express is product code in briard, keyed on the app's name.
 
 ## Checks
 
