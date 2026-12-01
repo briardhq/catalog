@@ -73,8 +73,11 @@ the app holding data, as the sum of its container's anonymous memory and what it
   name is older than the meaning; it is not the least the app runs in. A node grows its VM to
   hold it before the app starts, and before installing the app.
 - `peakMemoryMB`, optional, is the most the app held during its heaviest ordinary work (a
-  library scan, a full sync, a shelf of covers resized at once). An entry that leaves it out has
-  four times `minMemoryMB`. Twice the peak is the container's memory limit, and an app that
+  library scan, a full sync, a shelf of covers resized at once) on a large install: with far
+  more in the app than a new household has. It is a ceiling, so it errs high: a peak under an
+  install's real size has an app that is only large killed or reported. An app whose size is
+  the household's doing (Home Assistant and its integrations) declares none. An entry that
+  leaves it out has four times `minMemoryMB`. Twice the peak is the container's memory limit, and an app that
   stays over its peak for half an hour is reported to the household. An entry that declares one
   needs `minBriard` at the first release that reads the field, since an older node refuses a
   field it does not know.
