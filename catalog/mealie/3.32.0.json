@@ -1,0 +1,1 @@
+{"name":"mealie","version":"3.32.0","network":"private","containers":[{"name":"app","image":"ghcr.io/mealie-recipes/mealie@sha256:fcf6e2da559d9cc5f8409218c735a5d95d41ba3dfb1796013807acea8258a112","mounts":[{"tier":"data","dir":"app","path":"/app/data"}],"primary":true,"port":9000,"healthPath":"/api/app/about"}],"size":393330637,"installedSize":1118663168,"minMemoryMB":261}
