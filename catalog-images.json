@@ -17,5 +17,6 @@
   "ghcr.io/advplyr/audiobookshelf@sha256:60064c23f32fd9099fd39e82c5132c51701d1221135bbca04cd099b589e1edc3": { "amd64": "sha256-WH+EnCtWhbLiHfcLVUyu9S9SAGI+m1yK/XXl/kKb8gE=" },
   "ghcr.io/navidrome/navidrome@sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4": { "amd64": "sha256-LB7yG+b23xxNyIqoVESenQpor55Rj+HflVW0mN2zQAc=" },
   "ghcr.io/home-assistant/home-assistant@sha256:c9919da0a62f34530d1c640e15c4ec145e86360e22c30d6c55fb59304824f6b6": { "amd64": "sha256-izsSdebmRlM11+MJ8TYnoD1P56yaZl6h/Su+oDvUSn0=" },
-  "ghcr.io/mealie-recipes/mealie@sha256:fcf6e2da559d9cc5f8409218c735a5d95d41ba3dfb1796013807acea8258a112": { "amd64": "sha256-lHbl637KGSHkjJ0S/l+xJf2PXyJmD5KrrXAwKAWC2zo=" }
+  "ghcr.io/mealie-recipes/mealie@sha256:fcf6e2da559d9cc5f8409218c735a5d95d41ba3dfb1796013807acea8258a112": { "amd64": "sha256-lHbl637KGSHkjJ0S/l+xJf2PXyJmD5KrrXAwKAWC2zo=" },
+  "ghcr.io/home-assistant/home-assistant@sha256:fabc5f84d03dec802ed41cf744f6b66440d5b02a93ab5760d30e6b18d0abd630": { "amd64": "sha256-yoKhO8fI9FPP+yVAnBQG2igaglrL0Xq9KywL0yvvENc=" }
 }
