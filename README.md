@@ -54,6 +54,9 @@ nixpkgs channel briard follows, and the nightly run builds and publishes a new o
 `ghcr.io/briardhq/catalog/samba` when Samba's version there moves. A change made by hand under
 unchanged upstreams adds a fourth number: a rebuild for a fix in a library under the same Samba,
 or how an entry runs (`2.1.0-4.25.1.1` sets Files' `GOMEMLIMIT`, which its next versions keep).
+Docker runs two as well: `29.10.1-3.2.1` is Docker's engine 29.10.1 with Arcane 3.2.1, the page
+it is run from, whose version moves only when the engine's does. Its engine is listed first: the
+first container that mounts an app's data takes its start member, and the others start after it.
 
 ## Adding an app
 
