@@ -83,7 +83,10 @@ the app holding data, as the sum of its container's anonymous memory and what it
   leaves it out has four times `minMemoryMB`. Twice the peak is the container's memory limit, and an app that
   stays over its peak for half an hour is reported to the household. An entry that declares one
   needs `minBriard` at the first release that reads the field, since an older node refuses a
-  field it does not know.
+  field it does not know. An app whose own containers are whatever the household gives it
+  (Docker's engine) declares `-1`, no ceiling: it has no limit, is never reported for its size
+  and never restarted to make room, and its `minMemoryMB` is the app with nothing in it. That
+  value too needs `minBriard` at the first release that reads it.
 
 A changed figure is a new entry, as any change to an entry's bytes is. Anything the app needs
 beyond what a manifest can express is product code in briard, keyed on the app's name.
