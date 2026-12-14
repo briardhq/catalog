@@ -20,5 +20,6 @@
   "ghcr.io/mealie-recipes/mealie@sha256:fcf6e2da559d9cc5f8409218c735a5d95d41ba3dfb1796013807acea8258a112": { "amd64": "sha256-lHbl637KGSHkjJ0S/l+xJf2PXyJmD5KrrXAwKAWC2zo=" },
   "ghcr.io/home-assistant/home-assistant@sha256:fabc5f84d03dec802ed41cf744f6b66440d5b02a93ab5760d30e6b18d0abd630": { "amd64": "sha256-yoKhO8fI9FPP+yVAnBQG2igaglrL0Xq9KywL0yvvENc=" },
   "docker.io/library/docker@sha256:637dfe00c0d4978768f4037864ecf8cb35f7a7ca6125f588fda21846f324141f": { "amd64": "sha256-5RS99ZcoBNljzN5ej6cVSKz2V+BTv3QzYA2XviFIt+I=" },
-  "ghcr.io/getarcaneapp/manager@sha256:6901d20e2467685f152f649d0cccd3e6dd48ae1e44578b75139c4ac7920620f6": { "amd64": "sha256-WiNaVTvhw/Q4FKeMu5X2znJu8Qu1qAzyGRLeN3LnfzA=" }
+  "ghcr.io/getarcaneapp/manager@sha256:6901d20e2467685f152f649d0cccd3e6dd48ae1e44578b75139c4ac7920620f6": { "amd64": "sha256-WiNaVTvhw/Q4FKeMu5X2znJu8Qu1qAzyGRLeN3LnfzA=" },
+  "ghcr.io/esphome/esphome@sha256:472f08a866af92c790794c9d26781cbe2957cf45e614e9509e811ea0048fadfa": { "amd64": "sha256-9ay90usu8pWvgzg3aHMbv8NogAGE9wS9pp+Lr65TIY0=" }
 }
