@@ -8,7 +8,8 @@ catalog/<app>/<version>.json   one version of one app, kept for good
 catalog/main.json              the list as it stands here: each app's newest version, by the SHA-256 of its file
 catalog/latest.json            the published list, copied here when it is published; never edited by hand
 catalog-upstream.json          the upstream tag of an app's release, where it is not the bare X.Y.Z;
-                               and which containers run an image built here, not an upstream's
+                               which containers run an image built here, not an upstream's; and
+                               where a container that moves with the first reads its version
 catalog-images.json            the hash nix checks each pulled image against (tests only)
 ```
 
@@ -46,17 +47,31 @@ release carries that Briard, and waits here until then. Any other list change (a
 not-yet-installable app's line edited) goes to briardhq/signing as a pull request by hand, with
 the same edit committed here.
 
-**A version names one part per container**, in their order, joined by `-`. Most apps run one
-container and their version is its upstream's. Files runs two: `2.0.2-4.25.1` is Files 2.0.2 with
-Samba 4.25.1, the image its drive is served by. That image is the one this catalog does not pull
-from an upstream: briard's recipe (`catalog/samba-image.nix`) builds it against the head of the
-nixpkgs channel briard follows, and the nightly run builds and publishes a new one to
-`ghcr.io/briardhq/catalog/samba` when Samba's version there moves. A change made by hand under
-unchanged upstreams adds a fourth number: a rebuild for a fix in a library under the same Samba,
-or how an entry runs (`2.1.0-4.25.1.1` sets Files' `GOMEMLIMIT`, which its next versions keep).
-Docker runs two as well: `29.10.1-3.2.1` is Docker's engine 29.10.1 with Arcane 3.2.1, the page
-it is run from, whose version moves only when the engine's does. Its engine is listed first: the
-first container that mounts an app's data takes its start member, and the others start after it.
+**Each container names its version** (its `version`: its upstream's release, or for an image built
+here the release it packages), and the file names none of its own. A household is told the first
+container's; the list names the file by it and the first seven hex digits of the file's SHA-256, so
+two files under one version have two names. Home Assistant runs two: `2026.12.1.017e12b` is Home
+Assistant 2026.12.1 with the Matter Server 1.5.5, which runs only once Home Assistant connects to
+it. Its household is told `2026.12.1`, and of a file in which only the Matter Server moved,
+`2026.12.1 · Matter update`; of one in which no container moved (how an entry runs, a rebuild),
+`2026.12.1 · settings update`. A container after the first moves only with the first, except
+Samba below. The first container that mounts an app's data takes its start member, and the
+others start after it: Docker lists its engine first and Arcane, the page it is run from, second.
+
+Files runs two: Files and Samba, the image its drive is served by. That image is the one this
+catalog does not pull from an upstream: briard's recipe (`catalog/samba-image.nix`) builds it
+against the head of the nixpkgs channel briard follows, and the nightly run builds and publishes a
+new one to `ghcr.io/briardhq/catalog/samba` when Samba's version there moves, which is often a
+security fix, and so moves on its own.
+
+A file written before containers named their versions names one part per container in its own
+`version`, joined by `-` (`2.0.2-4.25.1` is Files 2.0.2 with Samba 4.25.1), and is listed under it;
+a fourth number in a part was a change made by hand under the same upstreams. Those files are kept
+as they are.
+
+A node ignores a field it does not know, so a version that adds one runs on an older Briard as if
+the field were not there. One that changes how the app runs, where its data lives or who reaches it
+names `minBriard`. The catalog's check refuses a field it does not know.
 
 ## Adding an app
 
@@ -82,8 +97,8 @@ the app holding data, as the sum of its container's anonymous memory and what it
   the household's doing (Home Assistant and its integrations) declares none. An entry that
   leaves it out has four times `minMemoryMB`. Twice the peak is the container's memory limit, and an app that
   stays over its peak for half an hour is reported to the household. An entry that declares one
-  needs `minBriard` at the first release that reads the field, since an older node refuses a
-  field it does not know. An app whose own containers are whatever the household gives it
+  needs `minBriard` at the first release that reads the field, since it changes how the app
+  runs. An app whose own containers are whatever the household gives it
   (Docker's engine) declares `-1`, no ceiling: it has no limit, is never reported for its size
   and never restarted to make room, and its `minMemoryMB` is the app with nothing in it plus a
   margin for the first containers the household runs (Docker: 65 MB measured, 256 declared).

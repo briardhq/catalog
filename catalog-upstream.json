@@ -2,5 +2,6 @@
   "mosquitto": { "tag": "{version}-alpine" },
   "files": { "tag": "{version}-stable", "built": { "samba": "samba-image" } },
   "mealie": { "tag": "v{version}" },
-  "freshrss": { "tag": "{version}-alpine" }
+  "freshrss": { "tag": "{version}-alpine" },
+  "home-assistant": { "with": { "matter": { "repo": "home-assistant/app-matter-server", "file": "matter_server/Dockerfile", "re": "matterjs-server:([0-9]+\\.[0-9]+\\.[0-9]+)@" } } }
 }
