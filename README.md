@@ -50,7 +50,7 @@ the same edit committed here.
 **Each container names its version** (its `version`: its upstream's release, or for an image built
 here the release it packages), and the file names none of its own. A household is told the first
 container's; the list names the file by it and the first seven hex digits of the file's SHA-256, so
-two files under one version have two names. Home Assistant runs two: `2026.12.1.017e12b` is Home
+two files under one version have two names. Home Assistant runs two: `2026.12.1.08a7c0f` is Home
 Assistant 2026.12.1 with the Matter Server 1.5.5, which runs only once Home Assistant connects to
 it. Its household is told `2026.12.1`, and of a file in which only the Matter Server moved,
 `2026.12.1 · Matter update`; of one in which no container moved (how an entry runs, a rebuild),
