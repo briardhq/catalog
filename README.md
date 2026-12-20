@@ -30,22 +30,27 @@ installs one unasked. Apps not yet installable are listed for households to ask 
 
 ## New versions
 
-`main.json` is what is edited and what the tests run; `latest.json` is what nodes are served. The
-two agree except where something here is ahead of what is published.
+A change moves through one line: `main.json` here, then the tests, then the dev machines' list,
+then [briardhq/signing](https://github.com/briardhq/signing), then `latest.json`, what nodes are
+served.
 
-A nightly run finds the newest upstream release of each published app, tests it (its VM tests, the
-upgrade from the published version, an audit of its image, a fresh install on stock Ubuntu) and
-proposes it; it is published once the owner merges it in
-[briardhq/signing](https://github.com/briardhq/signing), and publishing brings the version file,
-the published list, its image's hash and the version's line in `main.json` here.
+- **`main.json` gets every change.** A maintainer writes here; a nightly run finds the newest
+  upstream release of each app this list names, bumps the app from its line here, and commits
+  what passes back here, its version file, its line and its image's hash.
+- **The tests:** each app's VM tests, the upgrade from the published version, an audit of its
+  image, a fresh install on stock Ubuntu. Each run tests the new versions it found and any line
+  here the dev machines' list lacks.
+- **The dev machines' list** is the lines here that passed.
+- **Signing** is proposed the lines of that list that are ahead of what is published, and that
+  need no Briard newer than the stable release. A version may name the oldest Briard that can run
+  it (`minBriard`); a node below it is told to update Briard first, so such a version waits on the
+  dev machines' list until the stable release carries that Briard.
+- **`latest.json`** is what the owner merged there, copied here when it is published.
 
-Nothing publishes `main.json` on its own. An installable app's line that differs from the published
-one (a new version written by hand, an edited line) is put through the same tests and proposed when
-a maintainer asks for it. A version may name the oldest Briard that can run it (`minBriard`); a
-node below it is told to update Briard first, so such a version is proposed only once the stable
-release carries that Briard, and waits here until then. Any other list change (a line removed, or a
-not-yet-installable app's line edited) goes to briardhq/signing as a pull request by hand, with
-the same edit committed here.
+One way around the line: an urgent version of a published app is written from the published file,
+tested the same way, and proposed alone, while the line here waits for the stable release. The
+next bump here overtakes it. Any other list change (a line removed, or a not-yet-installable app's
+line edited) goes to briardhq/signing as a pull request by hand, with the same edit committed here.
 
 **Each container names its version** (its `version`: its upstream's release, or for an image built
 here the release it packages), and the file names none of its own. A household is told the first
