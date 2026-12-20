@@ -22,5 +22,10 @@
   "docker.io/library/docker@sha256:637dfe00c0d4978768f4037864ecf8cb35f7a7ca6125f588fda21846f324141f": { "amd64": "sha256-5RS99ZcoBNljzN5ej6cVSKz2V+BTv3QzYA2XviFIt+I=" },
   "ghcr.io/getarcaneapp/manager@sha256:6901d20e2467685f152f649d0cccd3e6dd48ae1e44578b75139c4ac7920620f6": { "amd64": "sha256-WiNaVTvhw/Q4FKeMu5X2znJu8Qu1qAzyGRLeN3LnfzA=" },
   "ghcr.io/esphome/esphome@sha256:8a5dce607bbb74329710d272a093a77f4259cd5c57a072e59241f1239454f58f": { "amd64": "sha256-9ay90usu8pWvgzg3aHMbv8NogAGE9wS9pp+Lr65TIY0=" },
-  "ghcr.io/matter-js/matterjs-server@sha256:ee149c7c67eff0e90f131e8f0d628f7b099591ec58473c8cda1209e8ae4df66e": { "amd64": "sha256-Yxw7GpkwJJd3oHjyCXql+mxL0uGtLZtRcGu3CpZl2T4=" }
+  "ghcr.io/matter-js/matterjs-server@sha256:ee149c7c67eff0e90f131e8f0d628f7b099591ec58473c8cda1209e8ae4df66e": { "amd64": "sha256-Yxw7GpkwJJd3oHjyCXql+mxL0uGtLZtRcGu3CpZl2T4=" },
+  "ghcr.io/home-assistant/home-assistant@sha256:fa89e5dd48140095bf5294949a4c8fdf5fd1bcf25bd2ef5b94638a68a140bbae": { "amd64": "sha256-/gIc/KSBoFMwJMJ/Ng9D3CjIBajGQwvQY2daQuoKkzw=" },
+  "ghcr.io/esphome/esphome@sha256:9eaa10a0d3995ed5b2d5e019118e2ad6628d3c4e433c827092a3133ccfc8c2ea": { "amd64": "sha256-gqzM7clsEpuhea6hGEDDvgEM9uJ83UvH0MnCus/vwXg=" },
+  "ghcr.io/advplyr/audiobookshelf@sha256:2a75a62a6f03133ec03a9464f925269fb97c9ccc2d044a469641d79297cf10ed": { "amd64": "sha256-jJRi7220bmO0ckP7mEUh7KZBmSHeWw2CXxAlOSz3YbM=" },
+  "ghcr.io/mealie-recipes/mealie@sha256:43e341f29ce3929e90ba3492e6f72046793bb18833d81138b0b0149903882392": { "amd64": "sha256-oBKUnW2aFlufsyP8wY86huH9K57jmBdDn4Kd4EADQaw=" },
+  "docker.io/library/docker@sha256:2e5afaf0dca61bfd7da2939d4d446772b9fdcd2f9da0d18a4613d4a454dfb30c": { "amd64": "sha256-yubSKrNC3OUpN0eeFlC/tOBLnK4SfDPoX+VA+ZmpBWk=" }
 }
