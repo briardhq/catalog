@@ -29,5 +29,6 @@
   "ghcr.io/mealie-recipes/mealie@sha256:43e341f29ce3929e90ba3492e6f72046793bb18833d81138b0b0149903882392": { "amd64": "sha256-oBKUnW2aFlufsyP8wY86huH9K57jmBdDn4Kd4EADQaw=" },
   "docker.io/library/docker@sha256:2e5afaf0dca61bfd7da2939d4d446772b9fdcd2f9da0d18a4613d4a454dfb30c": { "amd64": "sha256-yubSKrNC3OUpN0eeFlC/tOBLnK4SfDPoX+VA+ZmpBWk=" },
   "ghcr.io/esphome/esphome@sha256:fdb7390acb8882e11648b96b1fb40c0dff3955ae49ff3c589e111bec717ca122": { "amd64": "sha256-91Yq6EZAWxfJJ/lIn8Jx8XtPtaSEwsQ/Rp/N73duc1Y=" },
-  "ghcr.io/advplyr/audiobookshelf@sha256:fa87af8f53744247b52ccefbfa7a99e825eb561acad2012e41fe562387db97ef": { "amd64": "sha256-kdcuCcYkwwpg9vqlYERwGA2dJJeGo52QUleovnIgUuo=" }
+  "ghcr.io/advplyr/audiobookshelf@sha256:fa87af8f53744247b52ccefbfa7a99e825eb561acad2012e41fe562387db97ef": { "amd64": "sha256-kdcuCcYkwwpg9vqlYERwGA2dJJeGo52QUleovnIgUuo=" },
+  "ghcr.io/actualbudget/actual@sha256:a846c0e2696fb80ef7778def4997bdc906a85356148d4a38f62293b16d01b8bd": { "amd64": "sha256-C2l8YHW63kqtblEFbwD1uUgRpj8cInXHC1ds1TRXKl8=" }
 }
