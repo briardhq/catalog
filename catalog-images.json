@@ -31,5 +31,7 @@
   "ghcr.io/esphome/esphome@sha256:fdb7390acb8882e11648b96b1fb40c0dff3955ae49ff3c589e111bec717ca122": { "amd64": "sha256-91Yq6EZAWxfJJ/lIn8Jx8XtPtaSEwsQ/Rp/N73duc1Y=" },
   "ghcr.io/advplyr/audiobookshelf@sha256:fa87af8f53744247b52ccefbfa7a99e825eb561acad2012e41fe562387db97ef": { "amd64": "sha256-kdcuCcYkwwpg9vqlYERwGA2dJJeGo52QUleovnIgUuo=" },
   "ghcr.io/actualbudget/actual@sha256:a846c0e2696fb80ef7778def4997bdc906a85356148d4a38f62293b16d01b8bd": { "amd64": "sha256-C2l8YHW63kqtblEFbwD1uUgRpj8cInXHC1ds1TRXKl8=" },
-  "docker.io/gtstef/filebrowser@sha256:a22cdef870bb43ff11b8efef2d27e00cc8e077c12397a9d4fe121ef3c177307d": { "amd64": "sha256-59NRU6dwiXi6NoV1s7N0ovJDELRdMr9TeqwrWxnMUp8=" }
+  "docker.io/gtstef/filebrowser@sha256:a22cdef870bb43ff11b8efef2d27e00cc8e077c12397a9d4fe121ef3c177307d": { "amd64": "sha256-59NRU6dwiXi6NoV1s7N0ovJDELRdMr9TeqwrWxnMUp8=" },
+  "ghcr.io/advplyr/audiobookshelf@sha256:75bb72d40f0bc36791f24c3a1aef95cd4ddab3e1e39ad5eab9ea4fca91a9ef69": { "amd64": "sha256-yF7UjVcrRuGcUVHJJFym8OniiPl2CFlVxIGzmx3gdwg=" },
+  "ghcr.io/navidrome/navidrome@sha256:3df0fca81d2b81d3ccff31ab654dff091f87925aaf88ff1724fc4a6baed2e04f": { "amd64": "sha256-7qZEbD/75DS/kTY0Tu8fMv8YdzJUBblY81PqlbrLkAI=" }
 }
